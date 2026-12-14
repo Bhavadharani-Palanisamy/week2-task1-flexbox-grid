@@ -1,0 +1,270 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111827;
+    padding: 20px 8%;
+}
+
+/* Logo */
+.logo {
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+/* Login Button */
+.login-btn {
+    background: #38bdf8;
+    color: #111827;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* Pricing Section */
+
+.pricing-section {
+    text-align: center;
+    padding: 70px 8%;
+}
+
+.pricing-section h1 {
+    font-size: 35px;
+    color: #111827;
+}
+
+.subtitle {
+    color: #64748b;
+    margin: 15px 0 40px;
+}
+
+.pricing-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.pricing-card {
+    background: white;
+    padding: 35px 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.pricing-card h2 {
+    margin-bottom: 20px;
+}
+
+.pricing-card h3 {
+    font-size: 30px;
+    color: #0284c7;
+    margin-bottom: 25px;
+}
+
+.pricing-card h3 span {
+    font-size: 14px;
+    color: gray;
+}
+
+.pricing-card p {
+    margin: 18px 0;
+    color: #475569;
+}
+
+.pricing-card button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #0284c7;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.featured {
+    border: 2px solid #0284c7;
+    transform: scale(1.05);
+}
+/* Dashboard Section */
+
+.dashboard-section {
+    padding: 60px 8%;
+}
+
+.dashboard-section h1 {
+    color: #111827;
+    font-size: 32px;
+}
+
+.dashboard-subtitle {
+    color: #64748b;
+    margin: 12px 0 30px;
+}
+
+/* Dashboard Layout */
+
+.dashboard-layout {
+    display: grid;
+    grid-template-columns: 230px 1fr;
+    gap: 25px;
+}
+
+/* Sidebar */
+
+.sidebar {
+    background: #111827;
+    padding: 25px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.sidebar h2 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    color: #38bdf8;
+}
+
+/* Statistics Cards */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.stat-card h3 {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.stat-card h2 {
+    color: #0284c7;
+    margin: 15px 0;
+}
+
+.stat-card p {
+    color: green;
+    font-size: 13px;
+}
+
+/* Recent Activities */
+
+.activities {
+    background: white;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.activities h2 {
+    margin-bottom: 20px;
+}
+
+.activities p {
+    padding: 12px 0;
+    color: #475569;
+    border-bottom: 1px solid #eee;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .pricing-container {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .navbar {
+        padding: 15px 4%;
+    }
+}
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .login-btn {
+        margin: auto;
+    }
+
+    .pricing-card.featured {
+        transform: none;
+    }
+
+    .dashboard-section {
+        padding: 35px 5%;
+    }
+}

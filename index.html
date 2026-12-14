@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox and Grid Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">Flex<span>Grid</span></div>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+
+        <button class="login-btn">Login</button>
+    </nav>
+
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+
+        <h1>Choose Your Perfect Plan</h1>
+        <p class="subtitle">Simple pricing for everyone</p>
+
+        <div class="pricing-container">
+
+            <div class="pricing-card">
+                <h2>Basic</h2>
+                <h3>₹199<span>/month</span></h3>
+                <p>✔ 5 Projects</p>
+                <p>✔ Basic Support</p>
+                <p>✔ 10 GB Storage</p>
+                <button>Choose Plan</button>
+            </div>
+
+            <div class="pricing-card featured">
+                <h2>Standard</h2>
+                <h3>₹499<span>/month</span></h3>
+                <p>✔ 20 Projects</p>
+                <p>✔ Priority Support</p>
+                <p>✔ 50 GB Storage</p>
+                <button>Choose Plan</button>
+            </div>
+
+            <div class="pricing-card">
+                <h2>Premium</h2>
+                <h3>₹999<span>/month</span></h3>
+                <p>✔ Unlimited Projects</p>
+                <p>✔ 24/7 Support</p>
+                <p>✔ 100 GB Storage</p>
+                <button>Choose Plan</button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Dashboard Section -->
+    <section class="dashboard-section" id="dashboard">
+
+        <h1>Dashboard Overview</h1>
+        <p class="dashboard-subtitle">Welcome back! Here's your activity.</p>
+
+        <div class="dashboard-layout">
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <h2>My Dashboard</h2>
+                <a href="#">🏠 Overview</a>
+                <a href="#">📊 Analytics</a>
+                <a href="#">📁 Projects</a>
+                <a href="#">👥 Customers</a>
+                <a href="#">⚙ Settings</a>
+            </aside>
+
+            <!-- Main Dashboard -->
+            <div class="dashboard-content">
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <h3>Total Users</h3>
+                        <h2>2,450</h2>
+                        <p>+12% this month</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>Total Revenue</h3>
+                        <h2>₹45,000</h2>
+                        <p>+18% this month</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>Projects</h3>
+                        <h2>125</h2>
+                        <p>+8 new projects</p>
+                    </div>
+
+                </div>
+
+                <!-- Recent Activities -->
+                <div class="activities">
+                    <h2>Recent Activities</h2>
+
+                    <p>✔ New user registered</p>
+                    <p>✔ Project completed successfully</p>
+                    <p>✔ Payment received</p>
+                    <p>✔ New project created</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
